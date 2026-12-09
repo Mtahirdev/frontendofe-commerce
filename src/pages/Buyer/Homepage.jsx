@@ -49,7 +49,7 @@ const Homepage = () => {
             <Trending></Trending>
             <ProductGridOne></ProductGridOne>
             <Phone></Phone>
-            <FlashSale></FlashSale>
+            {/* <FlashSale></FlashSale> */}
             {/* <ShopByCategory></ShopByCategory> */}
             {/* <NewArrivals></NewArrivals> */}
 

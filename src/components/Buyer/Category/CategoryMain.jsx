@@ -15,10 +15,10 @@ const CategoryMain = () => {
     <Filter setcategoryOpen={setcategoryOpen} />
   ) : (
     <div>
-      <Banner />
-      <Trending></Trending>
-      <ProductGridOne></ProductGridOne>
       <CateHeading setcategoryOpen={setcategoryOpen} />
+      {/* <Banner /> */}
+      {/* <Trending></Trending> */}
+      <ProductGridOne></ProductGridOne>
       <Category />
       <ProductBox />
     </div>
